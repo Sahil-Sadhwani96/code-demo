@@ -1,6 +1,6 @@
 # code-demo
 My first git repository
 <br>
-hello word
+hello world! 
 <br>
 hru
